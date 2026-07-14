@@ -1,0 +1,23 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Factories\HasFactory;
+use Illuminate\Database\Eloquent\Model;
+
+class VoteScore extends Model
+{
+    use HasFactory;
+
+    protected $fillable = ['vote_id', 'criteria_id', 'score'];
+
+    public function vote()
+    {
+        return $this->belongsTo(Vote::class);
+    }
+
+    public function criteria()
+    {
+        return $this->belongsTo(Criteria::class);
+    }
+}

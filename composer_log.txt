@@ -1,0 +1,18 @@
+Cannot use phpoffice/phpword's latest version 1.4.0 as it requires ext-gd * which is missing from your platform.
+./composer.json has been updated
+Running composer update phpoffice/phpword --with-all-dependencies
+Loading composer repositories with package information
+Updating dependencies
+Your requirements could not be resolved to an installable set of packages.
+
+  Problem 1
+    - phpoffice/phpspreadsheet is locked to version 4.5.0 and an update of this package was not requested.
+    - phpoffice/phpspreadsheet 4.5.0 requires ext-gd * -> it is missing from your system. Install or enable PHP's gd extension.
+
+To enable extensions, verify that they are enabled in your .ini files:
+    - C:\xampp\php\php.ini
+You can also run `php --ini` in a terminal to see which files are used by PHP in CLI mode.
+Alternatively, you can run Composer with `--ignore-platform-req=ext-gd` to temporarily ignore these required extensions.
+You can also try re-running composer require with an explicit version constraint, e.g. "composer require phpoffice/phpword:*" to figure out if any version is installable, or "composer require phpoffice/phpword:^2.1" if you know which you need.
+
+Installation failed, reverting ./composer.json and ./composer.lock to their original content.
